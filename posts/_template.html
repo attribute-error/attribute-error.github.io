@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Article Title | Zhicheng Cao</title>
+  <meta
+    name="description"
+    content="Long-form research note on health AI, clinical text analysis, and statistical modeling."
+  >
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <div class="site-shell">
+    <header class="topbar">
+      <a class="brand" href="../index.html">
+        <span class="brand-mark" aria-hidden="true">ZC</span>
+        <span class="brand-copy">
+          <strong>Zhicheng Cao</strong>
+          <span>Health AI / Clinical Notes / Biostatistics</span>
+        </span>
+      </a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="../index.html">Home</a>
+        <a href="../blog.html">Archive</a>
+      </nav>
+    </header>
+
+    <main class="article-layout">
+      <article class="article-shell">
+        <div class="article-meta">
+          <span>YYYY.MM.DD</span>
+          <span>Topic</span>
+          <span>Note</span>
+        </div>
+        <h1 class="article-title">Article Title</h1>
+        <p class="article-intro">
+          Introduce the problem, the main claim, and the reason the note matters.
+        </p>
+
+        <div class="prose">
+          <h2>Problem</h2>
+          <p>Define the research question, task setup, and data boundaries.</p>
+
+          <h2>Method</h2>
+          <p>Describe the data processing, model choice, or analysis strategy.</p>
+
+          <h2>Interpretation</h2>
+          <p>Explain how to read the results, limitations, and method choices.</p>
+          <pre><code class="language-python">print("replace with your own example")</code></pre>
+
+          <h2>Next Step</h2>
+          <p>End with the unresolved question, next step, or project context.</p>
+        </div>
+
+        <p class="article-return">
+          <a class="text-link" href="../blog.html">Back to archive</a>
+        </p>
+      </article>
+    </main>
+
+    <footer class="footer">
+      <span>Research Note</span>
+      <span>© <span data-year></span> Zhicheng Cao</span>
+    </footer>
+  </div>
+
+  <script>
+    document.querySelectorAll("[data-year]").forEach((node) => {
+      node.textContent = new Date().getFullYear();
+    });
+  </script>
+</body>
+</html>

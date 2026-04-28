@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Building a Cohort for 30-Day Mortality Prediction on MIMIC | Zhicheng Cao</title>
+  <meta
+    name="description"
+    content="Research note on a multimodal MIMIC project, focused on cohort construction, label derivation, structured EHR processing, and evaluation."
+  >
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <div class="site-shell">
+    <header class="topbar">
+      <a class="brand" href="../index.html">
+        <span class="brand-mark" aria-hidden="true">ZC</span>
+        <span class="brand-copy">
+          <strong>Zhicheng Cao</strong>
+          <span>Health AI / Clinical Notes / Biostatistics</span>
+        </span>
+      </a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="../index.html">Home</a>
+        <a href="../blog.html">Archive</a>
+      </nav>
+    </header>
+
+    <main class="article-layout">
+      <article class="article-shell">
+        <div class="article-meta">
+          <span>2026.04</span>
+          <span>MIMIC</span>
+          <span>Research Note</span>
+        </div>
+        <h1 class="article-title">Building a Cohort for 30-Day Mortality Prediction on MIMIC</h1>
+        <p class="article-intro">
+          This note focuses on a question that comes earlier than the model and often matters more: how to define the cohort, derive the label, and align different EHR modalities in a 30-day post-discharge mortality prediction task.
+        </p>
+
+        <div class="prose">
+          <h2>Problem Setup</h2>
+          <p>
+            Short-term mortality prediction after hospitalization is not just a generic binary classification problem. It starts with a precise definition of the index admission, the prediction point, and a stable operational definition of 30-day post-discharge mortality.
+          </p>
+          <p>
+            In the multimodal fusion project I work on, these definitions are not secondary tasks. They determine whether the later modeling, evaluation, and interpretation are valid at all.
+          </p>
+
+          <h2>Cohort Construction</h2>
+          <p>
+            The core task at this stage is to organize admissions, demographics, laboratory values, vital signs, and ICD-based features into patient-level samples that are actually usable for research. Cohort construction determines who enters the study, which time windows are retained, and whether the outcome label is aligned with the available input data.
+          </p>
+          <p>
+            Rather than treating this as data cleaning, I think of it as a structured translation of the research question into dataset form.
+          </p>
+
+          <h2>Multimodal EHR Representation</h2>
+          <p>
+            The project combines longitudinal structured EHR data with more static covariates. The temporal data captures disease progression, while the static variables provide background context and diagnostic information. The real challenge is not simply combining them, but aligning them in time, granularity, and clinical meaning.
+          </p>
+          <p>
+            Multimodal fusion only becomes meaningful when the inputs are logically consistent before they ever reach the model.
+          </p>
+
+          <h2>Why Temporal Modeling</h2>
+          <p>
+            For the temporal component, I use LSTMs to model longitudinal clinical data. The point is not merely to use a sequence model, but to preserve the ordering of labs and vitals so that the model can reflect disease progression rather than a flattened cross-sectional snapshot.
+          </p>
+          <p>
+            In clinical prediction, time is often not extra information. It is part of the problem definition itself.
+          </p>
+
+          <h2>Evaluation Priorities</h2>
+          <p>
+            The main evaluation priorities in this project are predictive performance and calibration. The first asks whether the model separates higher-risk and lower-risk patients. The second asks whether its probability estimates are actually trustworthy.
+          </p>
+          <p>
+            This is one of the reasons I care about calibration so much. In health AI, a model with a good-looking score is not automatically a good research result.
+          </p>
+
+          <h2>What This Note Is For</h2>
+          <p>
+            This note does not report final results. Its purpose is to document the early-stage design work that often determines the quality of the entire study: method choices, data boundaries, and modeling assumptions that should remain visible and reusable later.
+          </p>
+        </div>
+
+        <p class="article-return">
+          <a class="text-link" href="../blog.html">Back to archive</a>
+        </p>
+      </article>
+    </main>
+
+    <footer class="footer">
+      <span>Research Note</span>
+      <span>© <span data-year></span> Zhicheng Cao</span>
+    </footer>
+  </div>
+
+  <script>
+    document.querySelectorAll("[data-year]").forEach((node) => {
+      node.textContent = new Date().getFullYear();
+    });
+  </script>
+</body>
+</html>

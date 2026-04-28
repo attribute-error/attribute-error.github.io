@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Research Notes | Zhicheng Cao</title>
+  <meta
+    name="description"
+    content="Research notes archive for Zhicheng Cao, covering health AI, clinical text analysis, and statistical modeling."
+  >
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="site-shell">
+    <header class="topbar">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">ZC</span>
+        <span class="brand-copy">
+          <strong>Zhicheng Cao</strong>
+          <span>Health AI / Clinical Notes / Biostatistics</span>
+        </span>
+      </a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="index.html#about">About</a>
+        <a href="index.html#research">Research</a>
+        <a href="index.html#projects">Projects</a>
+        <a href="blog.html" aria-current="page">Archive</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="page-head">
+        <p class="eyebrow">Research Archive</p>
+        <h1>Notes on cohort design, clinical text analysis, and statistical modeling.</h1>
+        <p>
+          A compact archive of project notes, method summaries, and thesis work.
+        </p>
+      </section>
+
+      <section class="archive-list">
+        <article class="archive-item">
+          <div class="archive-meta">
+            <span>2026.04</span>
+            <span>Research Note</span>
+            <span class="pill pill-live">Published</span>
+          </div>
+          <div class="archive-main">
+            <h3><a href="posts/mimic-mortality-cohort-note.html">Building a Cohort for 30-Day Mortality Prediction on MIMIC</a></h3>
+            <p>A note on cohort construction, label derivation, structured EHR alignment, and calibration in 30-day post-discharge mortality prediction.</p>
+          </div>
+          <div class="archive-tags">MIMIC / Multimodal Fusion / Cohort Design</div>
+        </article>
+
+        <article class="archive-item">
+          <div class="archive-meta">
+            <span>2026.04</span>
+            <span>Ongoing Project</span>
+            <span class="pill pill-draft">Ongoing</span>
+          </div>
+          <div class="archive-main">
+            <h3>Extracting Social Determinants of Health from Clinical Notes with Language Models</h3>
+            <p>A working record of note extraction, exploratory analysis, and note-linked cohort design for SDoH extraction from Duke EHR notes.</p>
+          </div>
+          <div class="archive-tags">Clinical Notes / LLMs / SDoH</div>
+        </article>
+
+        <article class="archive-item">
+          <div class="archive-meta">
+            <span>2024.04</span>
+            <span>Undergraduate Thesis</span>
+            <span class="pill pill-live">Completed</span>
+          </div>
+          <div class="archive-main">
+            <h3><a href="posts/beijing-air-quality-var-note.html">Air Quality Prediction in Beijing Based on the VAR Model</a></h3>
+            <p>A record of descriptive analysis, time series trends, VAR modeling, and interpretation for Beijing air quality data.</p>
+          </div>
+          <div class="archive-tags">Time Series / VAR / Environmental Data</div>
+        </article>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span>Research Notes Archive</span>
+      <span>© <span data-year></span> Zhicheng Cao</span>
+    </footer>
+  </div>
+
+  <script>
+    document.querySelectorAll("[data-year]").forEach((node) => {
+      node.textContent = new Date().getFullYear();
+    });
+  </script>
+</body>
+</html>

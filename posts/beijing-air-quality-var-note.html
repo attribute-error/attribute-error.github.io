@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Air Quality Prediction in Beijing Based on the VAR Model | Zhicheng Cao</title>
+  <meta
+    name="description"
+    content="Research note on an undergraduate VAR thesis on Beijing air quality, covering descriptive analysis, time series trends, Granger causality, and variance decomposition."
+  >
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <div class="site-shell">
+    <header class="topbar">
+      <a class="brand" href="../index.html">
+        <span class="brand-mark" aria-hidden="true">ZC</span>
+        <span class="brand-copy">
+          <strong>Zhicheng Cao</strong>
+          <span>Health AI / Clinical Notes / Biostatistics</span>
+        </span>
+      </a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="../index.html">Home</a>
+        <a href="../blog.html">Archive</a>
+      </nav>
+    </header>
+
+    <main class="article-layout">
+      <article class="article-shell">
+        <div class="article-meta">
+          <span>2024.04</span>
+          <span>VAR Model</span>
+          <span>Thesis Note</span>
+        </div>
+        <h1 class="article-title">Air Quality Prediction in Beijing Based on the VAR Model</h1>
+        <p class="article-intro">
+          This undergraduate thesis focused on air quality prediction in Beijing, with the goal of modeling and interpreting dynamic relationships among multiple pollutants rather than producing a single forecast alone.
+        </p>
+
+        <div class="prose">
+          <h2>Question and Data</h2>
+          <p>
+            The study used Beijing air pollution data from 2014 to 2015 and focused on six pollutant indicators together with related environmental factors. The initial question was straightforward: how do these pollutants move together, and does their joint behavior contain usable temporal structure?
+          </p>
+
+          <h2>Descriptive Analysis</h2>
+          <p>
+            Before modeling, I carried out descriptive statistical analysis to understand each pollutant's distribution, correlations, and overall variation. This step also helped identify seasonality, unusual fluctuations, and environmental relationships worth further investigation.
+          </p>
+
+          <h2>Time Series Perspective</h2>
+          <p>
+            Time series analysis served two purposes in the project: identifying trends in pollutant levels over time and separating short-term fluctuations from more stable seasonal patterns. Those dynamic features had to be clear before the VAR model could become analytically meaningful.
+          </p>
+
+          <h2>VAR Modeling</h2>
+          <p>
+            In the modeling stage, I focused on variable selection, model construction, and short-term prediction. The value of VAR was not only forecasting, but also its ability to let multiple time series enter one another's explanatory structure and preserve interdependence among pollutants.
+          </p>
+
+          <h2>Interpretation Methods</h2>
+          <p>
+            To assess the model's validity and robustness, I used Granger causality tests, orthogonal impulse response analysis, and variance decomposition. Together, they clarified leading relationships among variables, shock propagation paths, and the relative contribution of each variable to system variation.
+          </p>
+
+          <h2>Why It Still Matters</h2>
+          <p>
+            This project shaped how I think about research more broadly. Whether the data is environmental or clinical, I care less about prediction alone and more about whether a model reveals structural relationships that support better interpretation and more grounded conclusions.
+          </p>
+        </div>
+
+        <p class="article-return">
+          <a class="text-link" href="../blog.html">Back to archive</a>
+        </p>
+      </article>
+    </main>
+
+    <footer class="footer">
+      <span>Thesis Note</span>
+      <span>© <span data-year></span> Zhicheng Cao</span>
+    </footer>
+  </div>
+
+  <script>
+    document.querySelectorAll("[data-year]").forEach((node) => {
+      node.textContent = new Date().getFullYear();
+    });
+  </script>
+</body>
+</html>

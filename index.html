@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zhicheng Cao | Health AI Research</title>
+  <meta
+    name="description"
+    content="Academic website of Zhicheng Cao, focused on health AI, clinical prediction, clinical note understanding, and statistical modeling."
+  >
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="site-shell">
+    <header class="topbar">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">ZC</span>
+        <span class="brand-copy">
+          <strong>Zhicheng Cao</strong>
+          <span>Health AI / Clinical Notes / Biostatistics</span>
+        </span>
+      </a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#research">Research</a>
+        <a href="#writing">Notes</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="about">
+        <div class="hero-copy">
+          <p class="eyebrow">Health AI Research</p>
+          <h1>Zhicheng Cao </h1>
+          <h1> 曹致诚 </h1>
+          <p class="hero-lead">
+            I am an M.S. student in Biostatistics at Duke University School of Medicine, with a focus on health AI. My current work centers on multimodal EHR modeling, social determinants of health extraction from clinical notes, and research pipelines that combine statistical rigor with practical modeling.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="posts/mimic-mortality-cohort-note.html">Read Note</a>
+            <a class="button button-secondary" href="assets/downloads/zhicheng-cao-cv.pdf">Download CV</a>
+          </div>
+          <dl class="hero-facts">
+            <div>
+              <dt>Program</dt>
+              <dd>Duke School of Medicine, M.S. in Biostatistics, Health AI track, expected May 2027</dd>
+            </div>
+            <div>
+              <dt>Current Focus</dt>
+              <dd>30-day post-discharge mortality prediction, SDoH extraction from clinical notes, and cohort design</dd>
+            </div>
+            <div>
+              <dt>Background</dt>
+              <dd>B.Econ. in Economic Statistics, Renmin University of China, with training in time series, regression, and multivariate analysis</dd>
+            </div>
+          </dl>
+        </div>
+
+        <aside class="hero-figure">
+          <figure>
+            <div class="hero-avatar">
+              <img src="assets/shared/avatars/profile.jpg" alt="Portrait" loading="lazy">
+            </div>
+            <figcaption class="hero-caption">
+              <strong>Portrait</strong>
+            </figcaption>
+          </figure>
+        </aside>
+      </section>
+
+      <section class="section" id="research">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Research Areas</p>
+            <h2>Current work centers on three connected lines of inquiry.</h2>
+          </div>
+          <p>They span clinical risk prediction, clinical note understanding, and interpretable statistical modeling.</p>
+        </div>
+        <div class="research-grid">
+          <article class="theme-card">
+            <h3>Clinical Multimodal Prediction</h3>
+            <p>Focused on 30-day post-discharge mortality prediction on MIMIC, with emphasis on cohort construction, outcome definition, structured EHR representation, and temporal-static fusion.</p>
+          </article>
+
+          <article class="theme-card">
+            <h3>Clinical Notes &amp; SDoH</h3>
+            <p>Exploring how to extract social determinants of health from clinical notes through language model methods and rule-based pipelines so that unstructured text can support downstream analysis.</p>
+          </article>
+
+          <article class="theme-card">
+            <h3>Statistical Modeling</h3>
+            <p>Building on earlier training in time series analysis, with continued interest in variable relationships, dynamic structure, and model interpretability across environmental and health data.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="writing">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Research Notes</p>
+            <h2>Notes on project setup, methods, and interpretation.</h2>
+          </div>
+          <p>The notes archive documents cohort design, clinical text processing, and modeling choices in a form that can be revisited and extended.</p>
+        </div>
+        <div class="writing-grid">
+          <article class="feature-card">
+            <p class="feature-meta">Featured Note / 2026.04</p>
+            <h3><a href="posts/mimic-mortality-cohort-note.html">Building a Cohort for 30-Day Mortality Prediction on MIMIC</a></h3>
+            <p>A note on the earliest and most consequential stage of the multimodal fusion project: defining 30-day mortality labels, aligning heterogeneous EHR data, and treating calibration and cohort boundaries as first-order design decisions.</p>
+            <a class="text-link" href="posts/mimic-mortality-cohort-note.html">Read note</a>
+          </article>
+
+          <div class="note-list">
+            <article class="note-row">
+              <p class="note-meta">Ongoing Project / Duke School of Medicine</p>
+              <h3>Extracting SDoH from Clinical Notes with Language Models</h3>
+              <p>Focused on clinical note extraction and preprocessing, structured inclusion criteria, and note-linked cohort design for SDoH extraction from Duke EHR data.</p>
+              <span class="pill pill-draft">Ongoing</span>
+            </article>
+
+            <article class="note-row">
+              <p class="note-meta">Undergraduate Thesis / 2024.04</p>
+              <h3><a href="posts/beijing-air-quality-var-note.html">Air Quality Prediction in Beijing Based on the VAR Model</a></h3>
+              <p>Analyzing six pollutant indicators and environmental factors in Beijing air quality data through descriptive statistics, time series structure, and VAR-based interpretation.</p>
+              <span class="pill pill-live">Completed</span>
+            </article>
+
+            <a class="text-link" href="blog.html">View all notes</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="projects">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Projects</p>
+            <h2>Selected academic projects.</h2>
+          </div>
+          <p>These projects define the current research profile of the site.</p>
+        </div>
+        <div class="project-list" aria-label="Project list">
+          <article class="project-entry">
+            <div>
+              <p class="project-meta">Duke University / Student Researcher / 2025 - Present</p>
+              <h3>Predicting 30-Day Mortality after Hospital Discharge Using Multimodal Fusion on MIMIC</h3>
+              <p>Working under Dr. Chuan Hong on a multimodal fusion study, with responsibility for cohort construction, 30-day mortality label derivation, structured EHR processing, temporal modeling, and calibration assessment.</p>
+            </div>
+            <div class="project-facts">
+              <span>Advisor: Dr. Chuan Hong</span>
+              <span>Data: labs, vitals, demographics, ICD-based features</span>
+              <span>Methods: LSTM, multimodal fusion, discrimination, calibration</span>
+            </div>
+          </article>
+
+          <article class="project-entry">
+            <div>
+              <p class="project-meta">Duke University / Research Assistant / 2025 - Present</p>
+              <h3>Extracting Social Determinants of Health from Medical Notes using Large Language Models</h3>
+              <p>Working under Dr. Jessica Tenenbaum on Duke EHR clinical notes, with work spanning exploratory analysis, cohort construction, and extraction strategies for SDoH information from unstructured text.</p>
+            </div>
+            <div class="project-facts">
+              <span>Advisor: Dr. Jessica Tenenbaum</span>
+              <span>Work: note extraction, preprocessing, note-linked inclusion criteria</span>
+              <span>Methods: language models, rule-based pipelines, structured EHR support</span>
+            </div>
+          </article>
+
+          <article class="project-entry">
+            <div>
+              <p class="project-meta">Renmin University of China / Undergraduate Thesis / 2023 - 2024</p>
+              <h3>Research on Air Quality Prediction in Beijing Based on the VAR Model</h3>
+              <p>Built on 2014-2015 Beijing air pollution data, combining descriptive analysis, time series trend analysis, VAR modeling, and interpretation into a completed thesis and presentation.</p>
+            </div>
+            <div class="project-facts">
+              <span>Data: six pollutant indicators and environmental factors</span>
+              <span>Work: variable selection, short-term prediction, interpretation, presentation</span>
+              <span>Methods: VAR, Granger causality, orthogonal impulse response, variance decomposition</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="contact">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Contact</p>
+            <h2>Email, LinkedIn, and CV.</h2>
+          </div>
+          <p>Direct contact and core materials only.</p>
+        </div>
+        <div class="contact-card">
+          <div class="contact-item">
+            <span class="contact-label">Email</span>
+            <a href="mailto:zc260@duke.edu">zc260@duke.edu</a>
+          </div>
+          <div class="contact-item">
+            <span class="contact-label">LinkedIn</span>
+            <a href="https://www.linkedin.com/in/zhicheng-cao-6538b638">zhicheng-cao-6538b638</a>
+          </div>
+          <div class="contact-item">
+            <span class="contact-label">CV</span>
+            <a href="assets/downloads/zhicheng-cao-cv.pdf">Download PDF</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span>Zhicheng Cao Research Site</span>
+      <span>© <span data-year></span> Zhicheng Cao</span>
+    </footer>
+  </div>
+
+  <script>
+    document.querySelectorAll("[data-year]").forEach((node) => {
+      node.textContent = new Date().getFullYear();
+    });
+  </script>
+</body>
+</html>
